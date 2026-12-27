@@ -2,14 +2,16 @@
 
 For 4 players (2 v 2) or 6 players (3 v 3). One person creates a room and shares the 4-letter code or the link. Empty seats can be filled with computer players.
 
-## Put it online (free, one time)
+**Play it here: https://literature-game-zsm3.onrender.com**
 
-You need a GitHub account and a Render account. Both are free.
+## Where it is hosted
 
-1. On github.com, make a new repository, for example `literature-game`.
-2. Choose **uploading an existing file**, drag in everything in this folder (including the `public` folder), and commit.
-3. On render.com, sign in with GitHub. Choose **New**, then **Blueprint**, and pick the repository. It reads `render.yaml` and fills in the settings.
-4. When the deploy finishes, Render shows an address ending in `.onrender.com`. That is your game. Share it with friends.
+- Code: https://github.com/vignesh24102001/literature-game
+- Website: Render, free plan, service name `literature-game`
+
+To update the website after changing the code: upload the changed files to the GitHub repository, open the service on dashboard.render.com, and choose **Manual Deploy**, then **Deploy latest commit**.
+
+To host another copy from scratch: on render.com choose **New**, then **Web Service**, then **Public Git Repository**. Paste the repository link, pick the **Free** plan, and use `node server.js` as the start command.
 
 Good to know about the free plan:
 
