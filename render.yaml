@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: literature-game
+    runtime: node
+    plan: free
+    region: singapore
+    buildCommand: "echo nothing to build"
+    startCommand: node server.js
+    healthCheckPath: /healthz
