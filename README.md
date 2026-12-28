@@ -32,6 +32,6 @@ Good to know about the free plan:
 | `engine.js` | The rules in code: dealing, asking, claiming, endings |
 | `bot.js` | Computer players. They use only what a person in that seat could know |
 | `server.js` | Rooms, codes and turns. Each player is sent only their own cards |
-| `public/` | The page people see (`index.html`, `style.css`, `app.js`, fonts) |
+| `public/` | The page people see (`index.html`, `style.css`, `app.js`, fonts), plus the rules, strategy, about and privacy pages |
 | `render.yaml` | Settings for hosting on Render |
 | `test.js` | Checks the rules and plays 4,000 games. Run `node test.js` |

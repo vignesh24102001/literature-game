@@ -242,6 +242,7 @@ const PUBLIC = path.join(__dirname, 'public');
 const FILES = {
   '/': ['index.html', 'text/html; charset=utf-8'],
   '/index.html': ['index.html', 'text/html; charset=utf-8'],
+  ...Object.fromEntries(['rules', 'strategy', 'about', 'privacy'].map(p => [`/${p}`, [`${p}.html`, 'text/html; charset=utf-8']])),
   '/style.css': ['style.css', 'text/css; charset=utf-8'],
   '/app.js': ['app.js', 'text/javascript; charset=utf-8'],
   ...Object.fromEntries(['mukta-latin-400', 'mukta-latin-600', 'mukta-latin-700', 'rozha-one-latin-400']
